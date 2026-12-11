@@ -1,3 +1,5 @@
+[中文说明](README_CN.md)
+
 # Kids TV Launcher
 
 A simple TV launcher with adult/kid modes, PIN, daily limit and English quiz gate.
