@@ -2,7 +2,7 @@
 
 # Kids TV Launcher
 
-A simple TV launcher with adult/kid modes, PIN, session time limit and English quiz gate.
+A simple TV launcher with adult/kid modes, PIN, daily limit and English quiz gate.
 
 ## What it is
 
